@@ -41,7 +41,7 @@ const schema = {
   schema={schema}
 >
   <div class="dg-wrap">
-    <header class={`dg-hero ${hasPhoto ? 'dg-hero--home' : 'dg-hero--solo'}`}>
+    <header class={`dg-hero ${hasPhoto ? 'dg-hero--home' : 'dg-hero--solo dg-hero--statement'}`}>
       <div class="dg-hero__text">
         {page.heroKicker && <span class="dg-kicker">{page.heroKicker}</span>}
         <h1>{page.heroHeadline}</h1>
@@ -95,7 +95,7 @@ const schema = {
     </div>
   </section>
 
-  <section class="dg-block dg-proof" id="proof" style="padding-top:0">
+  <section class="dg-block dg-proof" id="proof">
     <div class="dg-wrap">
       <h2>{page.proofHeading}</h2>
       <div class="dg-proof__grid">
