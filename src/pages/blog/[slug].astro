@@ -123,8 +123,7 @@ const schema = {
           By
           {settings.founderLinkedIn && isFounder
             ? <a href={settings.founderLinkedIn} target="_blank" rel="noopener">{post.author || settings.founderName}</a>
-            : <strong>{post.author}</strong>}
-          {isFounder && settings.founderJobTitle && <>, {settings.founderJobTitle}, {settings.tradingName}</>}
+            : <strong>{post.author}</strong>}{isFounder && settings.founderJobTitle && <>, {settings.founderJobTitle}, {settings.tradingName}</>}
         </p>
       </header>
 
