@@ -70,7 +70,10 @@ function renderBlock(block, ctx) {
     case 'image': {
       if (!block.asset?.url) return ''
       const cap = block.caption ? `<figcaption>${esc(block.caption)}</figcaption>` : ''
-      return `<figure><img src="${esc(block.asset.url)}?w=1200&auto=format&q=80" alt="${esc(block.alt)}" loading="lazy" decoding="async">${cap}</figure>`
+      // width/height let the browser reserve space before the image loads, so the text doesn't jump.
+      const dims = block.asset.metadata?.dimensions
+      const size = dims?.width && dims?.height ? ` width="${Math.min(dims.width, 1200)}" height="${Math.round((dims.height * Math.min(dims.width, 1200)) / dims.width)}"` : ''
+      return `<figure><img src="${esc(block.asset.url)}?w=1200&auto=format&q=80" alt="${esc(block.alt)}"${size} loading="lazy" decoding="async">${cap}</figure>`
     }
     case 'threeColumnBlock': {
       if (!block.columns?.length) return ''

@@ -233,6 +233,9 @@ export async function getBlogPostBySlug(slug) {
       excerpt,
       content[]{
         ...,
+        _type == "image" => {
+          asset->{url, metadata{dimensions{width, height}}}
+        },
         _type == "threeColumnBlock" => {
           _type,
           columns[]{
