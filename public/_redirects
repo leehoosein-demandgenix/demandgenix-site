@@ -6,3 +6,7 @@
 # Unpublished November 2026. Both forms of the address, with and without the final slash.
 /blog/the-fractional-advantage-why-modern-growth-demands-a-new-hiring-model/ /blog/ 301
 /blog/the-fractional-advantage-why-modern-growth-demands-a-new-hiring-model /blog/ 301
+
+# Standard terms. 200 serves the PDF while the address bar stays on /terms.
+/terms /legal/demandgenix-standard-terms.pdf 200
+/terms/ /legal/demandgenix-standard-terms.pdf 200
