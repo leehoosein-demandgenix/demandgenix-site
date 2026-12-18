@@ -1,0 +1,11 @@
+# Standard terms PDF: open in the browser, and save under a sensible filename.
+# Cloudflare matches these rules on the address requested, not the file served, so each address needs its own.
+/terms
+  Content-Type: application/pdf
+  Content-Disposition: inline; filename="DemandGenix-Standard-Terms.pdf"
+/terms/
+  Content-Type: application/pdf
+  Content-Disposition: inline; filename="DemandGenix-Standard-Terms.pdf"
+/legal/demandgenix-standard-terms.pdf
+  Content-Type: application/pdf
+  Content-Disposition: inline; filename="DemandGenix-Standard-Terms.pdf"
